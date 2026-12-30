@@ -1,6 +1,9 @@
 {
   "v": 1,
-  "revokedIds": [],
-  "updatedAt": "2026-12-30T08:52:44.457Z",
-  "sig": "ghV7Pz5uUAQPOoHLsr5YdsCeuaI5Ohl-i63CHrij5r8dfjgmA9VynFfEXHbLXQGBUZ2EMku_W-AzUPxiupVfAg"
+  "revokedIds": [
+    "lic_8b8eef75",
+    "lic_8a86c6cb"
+  ],
+  "updatedAt": "2026-12-30T08:57:22.922Z",
+  "sig": "fm76kYZ6n9V7a2w4BvN6pds1OpZiB6TfUiDePWhKvzYDLdDNY2z6IFzb-YcBo8edaLSEhunJcgGVdyEOeDVlAw"
 }
